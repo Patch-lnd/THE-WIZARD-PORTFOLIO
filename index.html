@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Irving Portfolio Website</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="images/logo.png" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+          </nav>
+      </div>
+      <div class="header-text">
+        <p>Athlete & Visionary</p>
+        <h1>
+          Kyrie Irving<span> The Wizard</span><br />
+        </h1>
+      </div>
+    </div>
+
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/user.png" alt="Michael Jordan" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About MJ</h1>
+            <p>
+              Michael Jordan, often considered the greatest basketball player of
+              all time, was born on February 17, 1963, in Brooklyn, New York. He
+              played 15 seasons in the NBA, primarily with the Chicago Bulls,
+              leading them to six championships and earning six Finals MVP
+              awards. Known for his scoring ability, defensive skills, and
+              unmatched competitiveness, Jordan became a global icon and helped
+              popularize basketball worldwide. Beyond the court, he has
+              succeeded as a businessman and owner of the Charlotte Hornets. His
+              legacy continues to inspire athletes and fans across generations.
+            </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('career')">
+                Career
+              </p>
+              <p class="tab-links" onclick="opentab('archievements')">
+                Achievements
+              </p>
+              <p class="tab-links" onclick="opentab('livingstandard')">
+                Living Standard
+              </p>
+            </div>
+            <div class="tab-contents active-tab" id="career">
+              <ul>
+                <li>
+                  <span><i class="fa-solid fa-briefcase"></i> Current Role</span
+                  ><br />NBA Special Contributor on NBC & Peacock
+                </li>
+                <li>
+                  <span><i class="fa-solid fa-user-tie"></i> Legacy</span
+                  ><br />Global Basketball Icon
+                </li>
+                <li>
+                  <span
+                    ><i class="fa-solid fa-dollar-sign"></i> Financial
+                    Empire</span
+                  ><br />Net Worth Estimated at $3.5 Billion
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="archievements">
+              <ul>
+                <li>
+                  <span><i class="fa-solid fa-trophy"></i> Media Impact</span
+                  ><br />Influential Analyst in the NBA World
+                </li>
+                <li>
+                  <span
+                    ><i class="fa-solid fa-medal"></i> Business Ventures</span
+                  ><br />Co-owner of 23XI Racing & Former NBA Franchise Owner
+                </li>
+                <li>
+                  <span
+                    ><i class="fa-solid fa-hand-holding-heart"></i>
+                    Philanthropy</span
+                  ><br />Founder of Free Clinics in North Carolina
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="livingstandard">
+              <ul>
+                <li>
+                  <span><i class="fa-solid fa-house"></i> Lifestyle</span
+                  ><br />Resides in North Carolina, leads a private life focused
+                  on business and philanthropy
+                </li>
+                <li>
+                  <span
+                    ><i class="fa-solid fa-briefcase-medical"></i> Daily
+                    Life</span
+                  ><br />Active entrepreneur, invests in sports and community
+                  projects
+                </li>
+                <li>
+                  <span><i class="fa-solid fa-users"></i> Public Presence</span
+                  ><br />Frequent media contributor and mentor to athletes
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="The-Legend-MJ">
+      <div class="container">
+        <h1 class="sub-title">What Makes MJ Great</h1>
+        <div class="Why-MJ-Is-The-GOAT">
+          <div>
+            <i class="fa-solid fa-earth-americas"></i>
+            <h2>Michael Jordan's Impact</h2>
+            <p>
+              "Michael Jordan is more than a basketball legend; he is a symbol
+              of relentless determination, unmatched skill, and leadership that
+              changed the game forever. From clutch moments on the court to
+              building a global empire, MJ's greatness inspires generations
+              worldwide"
+            </p>
+            <a href="#">Understand His Impact</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-basketball-ball"></i>
+            <h2>Athlete</h2>
+            <p>
+              “A true champion on the court, known for his relentless
+              dedication, extraordinary skills, and the drive to push beyond
+              every limit. His performance inspires athletes worldwide to pursue
+              excellence and never give up.”
+            </p>
+            <a href="#">Understand His Impact</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-lightbulb"></i>
+            <h2>Visionary</h2>
+            <p>
+              “Beyond his athletic achievements, he is a visionary leader who
+              has transformed the game and inspired generations. His innovative
+              approach and leadership continue to shape the future of sports and
+              business alike.”
+            </p>
+            <a href="#">Understand His Impact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-----------portfolio--------- -->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">Career Highlights</h1>
+        <div class="Career-Highlights">
+          <div class="Highlights">
+            <img src="images/Highlights-1.png">
+            <div class="layer">
+               <h3>Air Jordan Legacy</h3>
+               <p></p>Discover Michael Jordan's enduring legacy — from inspiring generations to redefining basketball excellence. His story goes beyond the court.
+               <a href='#'><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="Highlights">
+            <img src="images/Highlights-2.png">
+            <div class="layer">
+               <h3>Michael Jordan - The GOAT</h3>
+               <p>Witness why Michael Jordan is the GOAT — with unmatched skills, legendary performances, and a drive that set him apart forever.</p>
+               <a href='#'><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="Highlights">
+            <img src="images/Highlights-3.png">
+            <div class="layer">
+               <h3>MJ's Journey</h3>
+               <p>Relive the legendary moments of Michael Jordan — from soaring dunks to clutch game-winners. Step into the story of basketball's greatest icon.</p>
+               <a href='#'><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">see more</a>
+      </div>
+    </div>
+  <!-- ------contact-------- --->
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-left">
+        <h1 class="sub-title">More Pictures</h1>
+        <p class="see-pngall">see-PNGALL</p>
+        <div class="social-icons">
+          <a href="https://facebook.com/"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <a href="images/my-cv.pdf" class="btn btn2">Download CV</a>
+      </div>
+      <div class="contact-right">
+        <form>
+          <input type="text" name="Name" placeholder="Your Name" required>
+          <input type="email" name="Email" placeholder="Your Email" required>
+          <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>copyright © vianey. <i class="fas fa-heart"></i>Made on th 14/08/2025</p>
+  </div>
+</div>
+<script>
+function opentab(tabname) {
+
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("tab-contents");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].classList.remove("active-tab");
+    }
+
+    tablinks = document.getElementsByClassName("tab-links");
+    for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].classList.remove("active-link");
+    }
+
+    document.getElementById(tabname).classList.add("active-tab");
+
+    event.currentTarget.classList.add("active-link");
+}
+
+function opentab(tabname) {
+
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("tab-contents");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].classList.remove("active-tab");
+    }
+
+    tablinks = document.getElementsByClassName("tab-links");
+    for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].classList.remove("active-link");
+    }
+
+    document.getElementById(tabname).classList.add("active-tab");
+
+    event.currentTarget.classList.add("active-link");
+}
+</script>
+<script>
+
+  var sidemenu = document.getElementById("sidemenu")
+
+  function openmenu(){
+    sidemenu.style.right = "0";
+  }
+  function closemenu(){
+    sidemenu.style.right = "-200px"
+  }
+
+</script>
+
+</body>
+</html>
